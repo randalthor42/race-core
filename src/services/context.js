@@ -10,7 +10,11 @@ import { systemClock } from '../util/clock.js';
 import { createEntityService } from './entityService.js';
 import { createLeagueService } from './leagueService.js';
 import { createResultsService } from './resultsService.js';
+import { createPointsService } from './pointsService.js';
+import { createStandingsService } from './standingsService.js';
 import { defaultStatuses } from '../results/statuses.js';
+import { loadPointsDir } from '../points/registry.js';
+import { repoPath } from '../config.js';
 
 /** Build the service objects on top of an opened store. */
 export function buildServices(ctx) {
@@ -18,6 +22,8 @@ export function buildServices(ctx) {
     entities: createEntityService(ctx),
     leagues: createLeagueService(ctx),
     results: createResultsService(ctx),
+    points: createPointsService(ctx),
+    standings: createStandingsService(ctx),
   };
 }
 
@@ -34,7 +40,9 @@ export async function createContext({
     const file = resolve(cwd, storePath || config.storePath);
     theStore = await openFileStore(file, { clock, create: createStore });
   }
-  const ctx = { config, store: theStore, clock, statuses: defaultStatuses() };
+  const statuses = defaultStatuses();
+  const points = await loadPointsDir(repoPath(config.pointsDir), { statuses });
+  const ctx = { config, store: theStore, clock, statuses, points };
   ctx.services = buildServices(ctx);
   return ctx;
 }

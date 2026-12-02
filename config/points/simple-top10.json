@@ -1,0 +1,8 @@
+{
+  "id": "simple-top10",
+  "name": "Simple top 10",
+  "description": "10 points for the win down to 1 point for tenth; only classified cars score.",
+  "positions": [10, 9, 8, 7, 6, 5, 4, 3, 2, 1],
+  "scoringStatuses": ["finished", "dnf"],
+  "requireClassified": true
+}
