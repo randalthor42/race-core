@@ -118,9 +118,9 @@ export function createStatusRegistry(defs = BUILTIN_STATUSES) {
     /** Map free text from a CSV ("Ret", "DQ", "finished") to a status id, or undefined. */
     resolve(text) {
       if (text === undefined || text === null) return undefined;
-      const key = aliasKey(text);
-      if (!key) return undefined;
-      return byAlias.get(key);
+      const alias = aliasKey(text);
+      if (!alias) return undefined;
+      return byAlias.get(alias);
     },
     list() {
       return [...byId.values()].sort((a, b) => a.rank - b.rank || (a.id < b.id ? -1 : 1));
