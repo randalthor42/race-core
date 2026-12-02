@@ -1,0 +1,18 @@
+{
+  "storePath": "runtime/race-core.json",
+  "pointsDir": "config/points",
+  "http": {
+    "port": 3100,
+    "host": "127.0.0.1",
+    "bodyLimitBytes": 5242880,
+    "publicDir": "public"
+  },
+  "classification": {
+    "minLapsPercent": 75
+  },
+  "telemetry": {
+    "distanceTolerancePct": 3,
+    "pitSpeedKph": 80,
+    "maxSampleGapMs": 2000
+  }
+}

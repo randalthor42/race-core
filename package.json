@@ -1,0 +1,21 @@
+{
+  "name": "race-core",
+  "version": "0.1.0",
+  "description": "Sim-racing league manager and lap-telemetry analyzer. Offline, no dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=22.2"
+  },
+  "bin": {
+    "race": "src/cli.js"
+  },
+  "scripts": {
+    "race": "node src/cli.js",
+    "test": "node scripts/test.js all",
+    "test:domain": "node scripts/test.js domain",
+    "test:services": "node scripts/test.js services",
+    "test:api": "node scripts/test.js api"
+  }
+}
