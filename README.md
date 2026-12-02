@@ -104,12 +104,37 @@ All drivers, teams, leagues and tracks are invented.
 
 ## Documentation
 
+For developers:
+
+- [docs/development.md](docs/development.md): setup, conventions, and how to add a command, endpoint, migration, points system or status
+- [docs/modules.md](docs/modules.md): every module and file with its main exports
 - [docs/architecture.md](docs/architecture.md): layers, registries and extension points
 - [docs/data-model.md](docs/data-model.md): entities and the store file
 - [docs/csv-formats.md](docs/csv-formats.md): results, entry list and telemetry CSV formats
 - [docs/points-systems.md](docs/points-systems.md): points tables and how a race is scored
-- [docs/cli.md](docs/cli.md), [docs/http-api.md](docs/http-api.md), [docs/testing.md](docs/testing.md)
+- [docs/cli.md](docs/cli.md): every command and option
+- [docs/http-api.md](docs/http-api.md): every endpoint, request and error
+- [docs/testing.md](docs/testing.md): test groups, kinds of tests, cross-platform rules
 - [ROADMAP.md](ROADMAP.md): planned features
+
+## Project layout
+
+```
+config/          race-core.json (defaults), points/*.json (points systems)
+docs/            developer documentation
+public/          static files for the API (empty in v1)
+samples/         generated sample league and telemetry
+scripts/         test runner, sample generators, demo, golden-file update
+src/
+  util/ time/ entities/ league/ results/ points/ standings/ telemetry/ import/   domain + helpers
+  store/         JSON file store and migrations
+  services/      use cases called by the CLI and the API
+  cli.js cli/    command line
+  http/          JSON API
+  format/        table, JSON and CSV output
+  samples/       seeded generators
+test/            one folder per module, plus helpers/ and fixtures/
+```
 
 ## License
 
