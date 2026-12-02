@@ -1,0 +1,27 @@
+# dependencies (none today, keep it that way)
+node_modules/
+
+# runtime data written by the CLI / server
+runtime/
+data/*.local.json
+*.tmp
+*.bak-*
+
+# test / coverage output
+coverage/
+.nyc_output/
+
+# build output (not used, listed so archives stay clean)
+dist/
+build/
+
+# python tooling occasionally used for local checks
+__pycache__/
+venv/
+.venv/
+
+# editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
