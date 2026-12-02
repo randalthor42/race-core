@@ -102,6 +102,7 @@ export async function runCli(argv, io = {}) {
     options: parsed.options,
     cwd,
     clock,
+    onListening: io.onListening,
     out: (text) => stdout(text.endsWith('\n') ? text : `${text}\n`),
     err: (text) => stderr(text.endsWith('\n') ? text : `${text}\n`),
     config() {
