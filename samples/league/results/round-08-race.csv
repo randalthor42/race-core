@@ -1,0 +1,21 @@
+pos,car,driver,status,laps,time,best_lap,laps_led,grid
+1,62,Cass Larkspur,Finished,23,39:23.571,1:41.886,1,1
+2,34,Ada Northcote,Finished,23,+8.097,1:42.195,,4
+3,46,Ivo Coldfell,Finished,23,+9.226,1:42.390,,2
+4,75,Zane Ironvale,Finished,23,+9.274,1:42.299,,5
+5,49,Wren Pellinore,Finished,23,+10.649,1:42.128,,7
+6,24,Rhea Yarrowby,Finished,23,+27.470,1:43.024,,10
+7,90,Gil Junipero,Finished,23,+38.746,1:43.532,,6
+8,78,Bram Rookwood,Finished,23,+46.019,1:43.770,,8
+9,35,Elin Westerly,Finished,23,+46.089,1:43.652,,9
+10,74,Soren Underhill,Finished,23,+56.509,1:43.992,,11
+11,14,Quin Stormley,Finished,23,+1:03.488,1:44.321,,12
+12,18,Juno Farrowind,Finished,22,+1 Lap,1:46.975,,13
+13,26,Hana Hollowell,Finished,22,+1 Lap,1:48.673,,16
+14,32,Uma Marrowby,Finished,22,+1 Lap,1:48.750,,18
+15,50,Lio Dunmere,Finished,22,+1 Lap,1:48.576,,15
+16,27,Mira Valemont,Finished,22,+1 Lap,1:49.147,,17
+17,33,Fenna Ashgrove,Finished,22,+1 Lap,1:48.929,,19
+18,48,Yuki Kestrelle,Finished,22,+1 Lap,1:49.340,,20
+19,4,Nils Thistledown,DNF,22,,1:41.845,22,3
+20,88,Vero Oakhurst,DNF,8,,1:48.241,,14

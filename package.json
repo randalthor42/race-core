@@ -16,6 +16,10 @@
     "test": "node scripts/test.js all",
     "test:domain": "node scripts/test.js domain",
     "test:services": "node scripts/test.js services",
-    "test:api": "node scripts/test.js api"
+    "test:api": "node scripts/test.js api",
+    "demo": "node scripts/demo.js",
+    "samples": "node scripts/make-league.js && node scripts/make-telemetry.js",
+    "check:samples": "node scripts/check-samples.js",
+    "serve": "node src/cli.js serve"
   }
 }
