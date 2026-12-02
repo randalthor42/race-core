@@ -41,9 +41,9 @@ export function createRouter(routes) {
   const compiled = routes.map((r) => ({ ...checkRoute(r), ...compilePath(r.path) }));
   const seen = new Set();
   for (const r of compiled) {
-    const key = `${r.method} ${r.path}`;
-    if (seen.has(key)) throw new Error(`Duplicate route: ${key}`);
-    seen.add(key);
+    const routeId = `${r.method} ${r.path}`;
+    if (seen.has(routeId)) throw new Error(`Duplicate route: ${routeId}`);
+    seen.add(routeId);
   }
   return {
     routes: compiled,
