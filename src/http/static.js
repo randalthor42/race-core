@@ -1,5 +1,5 @@
-// Static files from /public. v1 ships an empty folder (the web pages are a
-// roadmap item), so every request ends in 404 until files are added.
+// Static files from /public. v1 ships an empty folder, so every request ends
+// in 404 until files are added.
 
 import { stat, readFile } from 'node:fs/promises';
 import { join, normalize, extname, sep, resolve } from 'node:path';

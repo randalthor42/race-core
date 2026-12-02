@@ -115,7 +115,6 @@ For developers:
 - [docs/cli.md](docs/cli.md): every command and option
 - [docs/http-api.md](docs/http-api.md): every endpoint, request and error
 - [docs/testing.md](docs/testing.md): test groups, kinds of tests, cross-platform rules
-- [ROADMAP.md](ROADMAP.md): planned features
 
 ## Project layout
 

@@ -1,5 +1,5 @@
 // Simple driver season table: points, then wins, then name. Nothing is
-// configurable on purpose; countback tie-breaks are on the roadmap.
+// configurable on purpose.
 
 function emptyLine(driverId, name) {
   return {
