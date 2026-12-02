@@ -8,11 +8,16 @@ import { createMemoryStore } from '../store/memoryStore.js';
 import { loadMigrations } from '../store/migrate.js';
 import { systemClock } from '../util/clock.js';
 import { createEntityService } from './entityService.js';
+import { createLeagueService } from './leagueService.js';
+import { createResultsService } from './resultsService.js';
+import { defaultStatuses } from '../results/statuses.js';
 
 /** Build the service objects on top of an opened store. */
 export function buildServices(ctx) {
   return {
     entities: createEntityService(ctx),
+    leagues: createLeagueService(ctx),
+    results: createResultsService(ctx),
   };
 }
 
@@ -29,7 +34,7 @@ export async function createContext({
     const file = resolve(cwd, storePath || config.storePath);
     theStore = await openFileStore(file, { clock, create: createStore });
   }
-  const ctx = { config, store: theStore, clock };
+  const ctx = { config, store: theStore, clock, statuses: defaultStatuses() };
   ctx.services = buildServices(ctx);
   return ctx;
 }

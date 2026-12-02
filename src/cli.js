@@ -138,7 +138,7 @@ export async function runCli(argv, io = {}) {
       const problems = err.details?.problems;
       if (Array.isArray(problems)) {
         for (const p of problems.slice(0, 20)) {
-          const where = [p.row !== undefined ? `row ${p.row}` : null, p.field || p.column].filter(Boolean).join(' ');
+          const where = [p.row !== undefined ? `row ${p.row}` : null, p.field || p.column].filter(Boolean).join(', ');
           stderr(`  - ${where ? `${where}: ` : ''}${p.reason}\n`);
         }
         if (problems.length > 20) stderr(`  … and ${problems.length - 20} more\n`);
