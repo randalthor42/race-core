@@ -12,6 +12,7 @@ import { createLeagueService } from './leagueService.js';
 import { createResultsService } from './resultsService.js';
 import { createPointsService } from './pointsService.js';
 import { createStandingsService } from './standingsService.js';
+import { createTelemetryService } from './telemetryService.js';
 import { defaultStatuses } from '../results/statuses.js';
 import { loadPointsDir } from '../points/registry.js';
 import { repoPath } from '../config.js';
@@ -24,6 +25,7 @@ export function buildServices(ctx) {
     results: createResultsService(ctx),
     points: createPointsService(ctx),
     standings: createStandingsService(ctx),
+    telemetry: createTelemetryService(ctx),
   };
 }
 
