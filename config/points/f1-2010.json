@@ -1,0 +1,8 @@
+{
+  "id": "f1-2010",
+  "name": "Top-10 table 25-18-15",
+  "description": "Points for the first ten classified cars: 25, 18, 15, 12, 10, 8, 6, 4, 2, 1.",
+  "positions": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+  "scoringStatuses": ["finished", "dnf"],
+  "requireClassified": true
+}

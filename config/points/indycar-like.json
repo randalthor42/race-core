@@ -1,0 +1,9 @@
+{
+  "id": "indycar-like",
+  "name": "Deep table 50-40-35",
+  "description": "Every starter scores: 50, 40, 35, 32, 30 and down to 5 points; positions past the table also get 5.",
+  "positions": [50, 40, 35, 32, 30, 28, 26, 24, 22, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+  "scoringStatuses": ["finished", "dnf", "nc"],
+  "requireClassified": false,
+  "beyondTable": 5
+}
