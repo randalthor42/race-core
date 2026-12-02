@@ -59,5 +59,4 @@ curl -s localhost:3100/seasons/evening-cup-2026/standings
 ## Static files
 
 Files in `public/` are served for `GET`/`HEAD` requests that match no route. Paths that leave the folder and hidden
-files (`.gitkeep`) are never served; a folder serves its `index.html`. The folder is empty in v1: the web pages are a
-roadmap item.
+files (`.gitkeep`) are never served; a folder serves its `index.html`. The folder is empty in v1.

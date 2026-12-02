@@ -63,5 +63,4 @@ The v1 table is deliberately simple:
 - wins and podiums count classified places only
 - drivers on the entry list appear even before they score
 
-Bonuses (pole, fastest lap, laps led), configurable tie-breaks, standings after each round and team standings are
-on the [roadmap](../ROADMAP.md).
+v1 has no points bonuses, no configurable tie-breaks, no standings after each round and no team standings.

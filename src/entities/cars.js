@@ -1,5 +1,5 @@
-// Car classes ("GT3", "LMP2"). v1 classifies all classes together; per-class
-// results are on the roadmap, but entries already carry their class.
+// Car classes ("GT3", "LMP2"). v1 classifies all classes together; entries
+// still carry their class.
 
 import { Problems, checkString, isPlainObject } from '../util/validate.js';
 import { ConflictError, ValidationError } from '../util/errors.js';

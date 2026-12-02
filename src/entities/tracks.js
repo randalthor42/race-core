@@ -1,5 +1,5 @@
 // Tracks: name, layout and lap length in metres. `sectors` is reserved for
-// sector analysis (roadmap) and is always null in v1.
+// sector data and is always null in v1.
 
 import { Problems, checkString, checkInt, isPlainObject } from '../util/validate.js';
 import { ConflictError, ValidationError } from '../util/errors.js';
