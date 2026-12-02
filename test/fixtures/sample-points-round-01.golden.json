@@ -1,0 +1,238 @@
+{
+  "pointsSystem": {
+    "id": "f1-2010",
+    "name": "Top-10 table 25-18-15"
+  },
+  "round": {
+    "date": "2026-03-07",
+    "id": "twilight-gt-cup-2026-r1",
+    "name": "Northfield Circuit",
+    "number": 1
+  },
+  "rows": [
+    {
+      "carNumber": 4,
+      "classified": true,
+      "driverId": "nils-thistledown",
+      "name": "Nils Thistledown",
+      "place": 1,
+      "points": 25,
+      "position": 1,
+      "reason": "scored",
+      "status": "finished"
+    },
+    {
+      "carNumber": 62,
+      "classified": true,
+      "driverId": "cass-larkspur",
+      "name": "Cass Larkspur",
+      "place": 2,
+      "points": 18,
+      "position": 2,
+      "reason": "scored",
+      "status": "finished"
+    },
+    {
+      "carNumber": 75,
+      "classified": true,
+      "driverId": "zane-ironvale",
+      "name": "Zane Ironvale",
+      "place": 3,
+      "points": 15,
+      "position": 3,
+      "reason": "scored",
+      "status": "finished"
+    },
+    {
+      "carNumber": 46,
+      "classified": true,
+      "driverId": "ivo-coldfell",
+      "name": "Ivo Coldfell",
+      "place": 4,
+      "points": 12,
+      "position": 4,
+      "reason": "scored",
+      "status": "finished"
+    },
+    {
+      "carNumber": 49,
+      "classified": true,
+      "driverId": "wren-pellinore",
+      "name": "Wren Pellinore",
+      "place": 5,
+      "points": 10,
+      "position": 5,
+      "reason": "scored",
+      "status": "finished"
+    },
+    {
+      "carNumber": 34,
+      "classified": true,
+      "driverId": "ada-northcote",
+      "name": "Ada Northcote",
+      "place": 6,
+      "points": 8,
+      "position": 6,
+      "reason": "scored",
+      "status": "finished"
+    },
+    {
+      "carNumber": 24,
+      "classified": true,
+      "driverId": "rhea-yarrowby",
+      "name": "Rhea Yarrowby",
+      "place": 7,
+      "points": 6,
+      "position": 7,
+      "reason": "scored",
+      "status": "finished"
+    },
+    {
+      "carNumber": 90,
+      "classified": true,
+      "driverId": "gil-junipero",
+      "name": "Gil Junipero",
+      "place": 8,
+      "points": 4,
+      "position": 8,
+      "reason": "scored",
+      "status": "finished"
+    },
+    {
+      "carNumber": 78,
+      "classified": true,
+      "driverId": "bram-rookwood",
+      "name": "Bram Rookwood",
+      "place": 9,
+      "points": 2,
+      "position": 9,
+      "reason": "scored",
+      "status": "finished"
+    },
+    {
+      "carNumber": 35,
+      "classified": true,
+      "driverId": "elin-westerly",
+      "name": "Elin Westerly",
+      "place": 10,
+      "points": 1,
+      "position": 10,
+      "reason": "scored",
+      "status": "finished"
+    },
+    {
+      "carNumber": 74,
+      "classified": true,
+      "driverId": "soren-underhill",
+      "name": "Soren Underhill",
+      "place": 11,
+      "points": 0,
+      "position": 11,
+      "reason": "outside-table",
+      "status": "finished"
+    },
+    {
+      "carNumber": 14,
+      "classified": true,
+      "driverId": "quin-stormley",
+      "name": "Quin Stormley",
+      "place": 12,
+      "points": 0,
+      "position": 12,
+      "reason": "outside-table",
+      "status": "finished"
+    },
+    {
+      "carNumber": 18,
+      "classified": true,
+      "driverId": "juno-farrowind",
+      "name": "Juno Farrowind",
+      "place": 13,
+      "points": 0,
+      "position": 13,
+      "reason": "outside-table",
+      "status": "finished"
+    },
+    {
+      "carNumber": 88,
+      "classified": true,
+      "driverId": "vero-oakhurst",
+      "name": "Vero Oakhurst",
+      "place": 14,
+      "points": 0,
+      "position": 14,
+      "reason": "outside-table",
+      "status": "finished"
+    },
+    {
+      "carNumber": 26,
+      "classified": true,
+      "driverId": "hana-hollowell",
+      "name": "Hana Hollowell",
+      "place": 15,
+      "points": 0,
+      "position": 15,
+      "reason": "outside-table",
+      "status": "finished"
+    },
+    {
+      "carNumber": 32,
+      "classified": true,
+      "driverId": "uma-marrowby",
+      "name": "Uma Marrowby",
+      "place": 16,
+      "points": 0,
+      "position": 16,
+      "reason": "outside-table",
+      "status": "finished"
+    },
+    {
+      "carNumber": 33,
+      "classified": true,
+      "driverId": "fenna-ashgrove",
+      "name": "Fenna Ashgrove",
+      "place": 17,
+      "points": 0,
+      "position": 17,
+      "reason": "outside-table",
+      "status": "finished"
+    },
+    {
+      "carNumber": 27,
+      "classified": true,
+      "driverId": "mira-valemont",
+      "name": "Mira Valemont",
+      "place": 18,
+      "points": 0,
+      "position": 18,
+      "reason": "outside-table",
+      "status": "dnf"
+    },
+    {
+      "carNumber": 50,
+      "classified": true,
+      "driverId": "lio-dunmere",
+      "name": "Lio Dunmere",
+      "place": 19,
+      "points": 0,
+      "position": 19,
+      "reason": "outside-table",
+      "status": "dnf"
+    },
+    {
+      "carNumber": 48,
+      "classified": false,
+      "driverId": "yuki-kestrelle",
+      "name": "Yuki Kestrelle",
+      "place": null,
+      "points": 0,
+      "position": 20,
+      "reason": "not-classified",
+      "status": "dnf"
+    }
+  ],
+  "seasonId": "twilight-gt-cup-2026",
+  "sessionId": "twilight-gt-cup-2026-r1-race",
+  "sessionType": "race",
+  "totalAwarded": 101
+}

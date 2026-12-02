@@ -1,0 +1,247 @@
+{
+  "seed": 42,
+  "league": {
+    "name": "Twilight GT Cup",
+    "defaultPointsSystem": "f1-2010"
+  },
+  "season": {
+    "year": 2026,
+    "name": "Twilight GT Cup 2026"
+  },
+  "classes": [
+    {
+      "name": "GT3"
+    },
+    {
+      "name": "GT4"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Kestrel Motorsport",
+      "colour": "#1e90ff"
+    },
+    {
+      "name": "Lumen Racing",
+      "colour": "#ff8800"
+    },
+    {
+      "name": "Ironvale Works",
+      "colour": "#6b6b6b"
+    },
+    {
+      "name": "Bluecrest Racing",
+      "colour": "#0047ab"
+    },
+    {
+      "name": "Northstar GT",
+      "colour": "#c0c0c0"
+    },
+    {
+      "name": "Copperline Motorsport",
+      "colour": "#b87333"
+    },
+    {
+      "name": "Halcyon Racing",
+      "colour": "#40e0d0"
+    },
+    {
+      "name": "Redfern Speed",
+      "colour": "#c41e3a"
+    },
+    {
+      "name": "Silverbirch Racing",
+      "colour": "#e5e4e2"
+    },
+    {
+      "name": "Tidewater Motorsport",
+      "colour": "#2e8b57"
+    }
+  ],
+  "tracks": [
+    {
+      "name": "Northfield Circuit",
+      "lengthM": 4200
+    },
+    {
+      "name": "Hollow Ridge",
+      "lengthM": 3900
+    },
+    {
+      "name": "Redcliff Motorpark",
+      "lengthM": 3300
+    },
+    {
+      "name": "Coldwater Raceway",
+      "lengthM": 5100
+    },
+    {
+      "name": "Saltmarsh Speedway",
+      "lengthM": 2800
+    },
+    {
+      "name": "Ashby Park",
+      "lengthM": 2500
+    },
+    {
+      "name": "Lake Varra Ring",
+      "lengthM": 3600
+    },
+    {
+      "name": "Pine Hollow Circuit",
+      "lengthM": 4600
+    }
+  ],
+  "drivers": [
+    {
+      "name": "Nils Thistledown",
+      "number": 4,
+      "country": "ES"
+    },
+    {
+      "name": "Rhea Yarrowby",
+      "number": 24,
+      "country": "AU"
+    },
+    {
+      "name": "Bram Rookwood",
+      "number": 78,
+      "country": "ES"
+    },
+    {
+      "name": "Ivo Coldfell",
+      "number": 46,
+      "country": "SE"
+    },
+    {
+      "name": "Zane Ironvale",
+      "number": 75,
+      "country": "IT"
+    },
+    {
+      "name": "Wren Pellinore",
+      "number": 49,
+      "country": "BR"
+    },
+    {
+      "name": "Ada Northcote",
+      "number": 34,
+      "country": "NL"
+    },
+    {
+      "name": "Elin Westerly",
+      "number": 35,
+      "country": "SE"
+    },
+    {
+      "name": "Gil Junipero",
+      "number": 90,
+      "country": "AU"
+    },
+    {
+      "name": "Soren Underhill",
+      "number": 74,
+      "country": "AU"
+    },
+    {
+      "name": "Cass Larkspur",
+      "number": 62,
+      "country": "SE"
+    },
+    {
+      "name": "Quin Stormley",
+      "number": 14,
+      "country": "GB"
+    },
+    {
+      "name": "Juno Farrowind",
+      "number": 18,
+      "country": "BR"
+    },
+    {
+      "name": "Mira Valemont",
+      "number": 27,
+      "country": "ES"
+    },
+    {
+      "name": "Uma Marrowby",
+      "number": 32,
+      "country": "AU"
+    },
+    {
+      "name": "Hana Hollowell",
+      "number": 26,
+      "country": "IT"
+    },
+    {
+      "name": "Vero Oakhurst",
+      "number": 88,
+      "country": "FR"
+    },
+    {
+      "name": "Lio Dunmere",
+      "number": 50,
+      "country": "JP"
+    },
+    {
+      "name": "Fenna Ashgrove",
+      "number": 33,
+      "country": "NZ"
+    },
+    {
+      "name": "Yuki Kestrelle",
+      "number": 48,
+      "country": "BR"
+    }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "track": "Northfield Circuit",
+      "date": "2026-03-07",
+      "laps": 25
+    },
+    {
+      "number": 2,
+      "track": "Hollow Ridge",
+      "date": "2026-03-21",
+      "laps": 27
+    },
+    {
+      "number": 3,
+      "track": "Redcliff Motorpark",
+      "date": "2026-04-04",
+      "laps": 32
+    },
+    {
+      "number": 4,
+      "track": "Coldwater Raceway",
+      "date": "2026-04-18",
+      "laps": 21
+    },
+    {
+      "number": 5,
+      "track": "Saltmarsh Speedway",
+      "date": "2026-05-02",
+      "laps": 38
+    },
+    {
+      "number": 6,
+      "track": "Ashby Park",
+      "date": "2026-05-16",
+      "laps": 43
+    },
+    {
+      "number": 7,
+      "track": "Lake Varra Ring",
+      "date": "2026-05-30",
+      "laps": 30
+    },
+    {
+      "number": 8,
+      "track": "Pine Hollow Circuit",
+      "date": "2026-06-13",
+      "laps": 23
+    }
+  ]
+}

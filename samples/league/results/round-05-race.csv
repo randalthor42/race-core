@@ -1,0 +1,21 @@
+pos,car,driver,status,laps,time,best_lap,laps_led,grid
+1,62,Cass Larkspur,Finished,38,39:21.488,1:01.614,38,2
+2,46,Ivo Coldfell,Finished,38,+12.320,1:02.009,,4
+3,75,Zane Ironvale,Finished,38,+12.740,1:01.798,,3
+4,4,Nils Thistledown,Finished,38,+25.073,1:02.213,,1
+5,34,Ada Northcote,Finished,38,+28.139,1:02.044,,6
+6,49,Wren Pellinore,Finished,38,+29.943,1:02.392,,5
+7,90,Gil Junipero,Finished,38,+46.645,1:02.758,,8
+8,14,Quin Stormley,Finished,38,+1:02.183,1:03.109,,12
+9,74,Soren Underhill,Finished,37,+1 Lap,1:03.338,,9
+10,18,Juno Farrowind,Finished,36,+2 Laps,1:05.044,,13
+11,26,Hana Hollowell,Finished,36,+2 Laps,1:05.763,,14
+12,88,Vero Oakhurst,Finished,36,+2 Laps,1:05.924,,17
+13,32,Uma Marrowby,Finished,36,+2 Laps,1:06.076,,16
+14,33,Fenna Ashgrove,Finished,35,+3 Laps,1:06.780,,20
+15,50,Lio Dunmere,DNF,35,,1:06.028,,15
+16,48,Yuki Kestrelle,DNF,26,,1:06.960,,19
+17,27,Mira Valemont,DNF,22,,1:06.284,,18
+18,78,Bram Rookwood,DNF,19,,1:03.169,,11
+19,24,Rhea Yarrowby,DNF,9,,1:02.573,,7
+20,35,Elin Westerly,DNF,8,,1:03.006,,10
